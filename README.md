@@ -80,43 +80,25 @@ python3 -m uvicorn app.main:app --reload --port 8000
 #### 요청 본문 (Request Body) 예시
 
 ```json
-{
-  "buyerId": 101,
-  "buyerName": "김청년",
-  "buyerAge": 30,
-  "buyerGender": "남성",
-  "buyerAddress": "서울특별시 강남구",
-  "buyerNumber": "010-1111-2222",
-  "buyerEmail": "kim.youth@example.com",
-  "profileImage": "s3://bucket/profiles/kim.jpg",
-  "home_lat": 37.4979,
-  "home_lng": 127.0276,
-  "trustProfile": {
-    "trustId": 1,
-    "awards": [
-      "청년농업인상 수상"
-    ],
-    "interestCrop": [
-      "쌀",
-      "콩"
-    ],
-    "experience": "초보",
-    "wantTrade": [
-      "임대"
-    ],
-    "oneIntroduction": "열정으로 농사짓겠습니다!",
-    "introduction": "안녕하세요. 농업에 미래를 걸고 귀농을 희망하는 김청년입니다. 쌀과 콩 재배에 관심이 많으며, 성실하게 배우고 일하겠습니다.",
-    "videoURL": null,
-    "sns": "instagram.com/kim.youth.farm",
-    "personal": null,
-    "trustScore": "85",
-    "buyerId": 101,
-    "equipment": [
-      "트랙터",
-      "경운기"
-    ],
-    "budget": 6000000,
-    "wantPeriod": "즉시"
-  }
-}
+        {
+            "buyerId": 1,
+            "buyerLat": 36.7699014773886,
+            "buyerLng": 126.931629633527,
+            "trustProfile": {
+                "interestCrop": [
+                    "사과",
+                    "귤"
+                ],
+                "equipment": [
+                    "트렉터"
+                ],
+                "wantTrade": [
+                    "토지 매입",
+                    "임대"
+                ],
+                "budget": 10000,
+                "wantPeriod": "1년"
+            }
+        }
+
 ```
